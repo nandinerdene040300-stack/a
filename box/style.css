@@ -1,0 +1,35 @@
+.hello{
+    border: 8px black solid;
+    width: 500px;
+    height: 900px;
+    border-radius: 0%;
+    padding: 2px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin: auto;
+    }
+    .hi{
+    border: 10px red solid;
+    width: 300px;
+    height: 300px;
+    margin: 100px;
+    border-top: 15px red dashed;
+    border-bottom:7px purple dashed;
+    border-left:5px blue dashed ;
+    border-right:10px green dashed ;
+
+    }
+    .bye{
+        border: 8px blue solid;
+        height: 300px;
+        margin: 100px;
+        border-bottom-left-radius:40px ;
+        border-bottom-right-radius: 60px;
+        border-top: 8px orange solid;
+        border-left:8px blue solid;
+        border-right:8x green solid ;
+        border-bottom: 8px purple solid;
+        border-top-left-radius: 80px;
+    }

@@ -1,0 +1,99 @@
+.etseg {
+    border: 10px black solid;
+    width: 800px;
+    height: 400px;
+    display: flex;
+    gap: 10px ;
+    background-color: black;
+}
+.hvvhed1{
+    width: 25% ;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px ;
+}
+.ulaan{
+    width: 100%;
+    height:60%;
+    background-color: red;
+}
+.tsagaan{
+    width: 100%;
+    height: 40%;
+    background-color: white;
+}
+.hvvhed2{
+    width: 75%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px ;
+}
+.hevtee1{
+    width: 100%;
+    height: 30%;
+    gap: 10px;
+    display: flex;
+}
+.tsenher{
+    width: 45%;
+    height: 100%;
+    background-color: aqua;
+}
+.bor{
+    width: 65%;
+    height: 100%;
+    background-color: burlywood;
+}
+.hevtee2{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    gap: 10px;
+}
+.duruvungu{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+.tom{
+    width: 100% ;
+    height: 60% ;
+    display: flex;
+    gap: 10px;
+   
+}
+.bor2{
+    width: 40%;
+    height: 100%;
+    background-color: burlywood;
+}
+.tsagaan2{
+    width: 60%;
+    height: 100%;
+    background-color: white;
+}
+.jijig{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    gap: 10px;
+}
+.ulaan2{
+    width: 60%;
+    height: 100%;
+    background-color: red;
+}
+.tsenher2{
+    width: 40%;
+    height: 100%;
+    background-color: aqua;
+}
+.negungu{
+    width: 30%;
+    height: 100%;
+    background-color: red;
+}
